@@ -1,0 +1,6 @@
+{
+  "name": " भगवत गीता ",
+  "description": "सम्पूर्ण 18 अध्याय और श्लोक, हिन्दी अनुवाद, ऑडियो और कृष्ण एआई मार्गदर्शक के साथ एक दिव्य आध्यात्मिक अनुभव।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
